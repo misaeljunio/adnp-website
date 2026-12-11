@@ -57,7 +57,7 @@ export function Hero() {
               {/* Logo mark */}
               <div className="h-44 w-44 overflow-hidden rounded-full bg-[#0976B2] shadow-xl ring-4 ring-[#DBC19C] ring-offset-4 ring-offset-[#FAFAF8]">
                 <Image
-                  src="/adnp-website/logo-hero.png"
+                  src="/logo-hero.png"
                   alt="ADNP 46 anos Logo"
                   width={200}
                   height={200}
