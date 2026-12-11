@@ -8,7 +8,7 @@ type LogoMarkProps = {
 export function LogoMark({ size = 64, className = "" }: LogoMarkProps) {
   return (
     <Image
-      src="/adnp-website/logo.png"
+      src="/logo.png"
       alt="ADNP Logo"
       width={size}
       height={size}
