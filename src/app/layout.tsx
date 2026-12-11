@@ -5,8 +5,8 @@ export const metadata: Metadata = {
   title: "Assembleia de Deus Novas de Paz",
   description: "Igreja ADNP — fé, esperança e comunhão.",
   icons: {
-  icon: "/adnp-website/logo.png",
-  apple: "/adnp-website/logo.png",
+  icon: "/logo.png",
+  apple: "/logo.png",
   },
 };
 
