@@ -13,11 +13,6 @@ const contactItems = [
     href: `tel:${siteConfig.phone.replace(/\D/g, "")}`,
   },
   {
-    label: "WhatsApp",
-    value: siteConfig.whatsapp,
-    href: `https://wa.me/55${siteConfig.whatsapp.replace(/\D/g, "")}`,
-  },
-  {
     label: "Instagram",
     value: siteConfig.instagram,
     href: `https://instagram.com/${siteConfig.instagram.replace("@", "")}`,
