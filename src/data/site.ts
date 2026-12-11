@@ -4,9 +4,8 @@ export const siteConfig = {
   slogan: "Anunciar boas novas: Jesus é o caminho, a verdade e a vida",
   description:
     "Somos uma igreja comprometida com a Palavra de Deus, 46 anos cuidando de vidas e escrevendo histórias",
-  address: "Q. 17, 511-765 - Valparaizo I, Valparaíso de Goiás - GO",
-  phone: "(00) 00000-0000",
-  whatsapp: "(00) 00000-0000",
+  address: "Q. 17/19 lotes de 1/6, Etapa A - Valparaizo I, Valparaíso de Goiás - GO",
+  phone: "(61) 3627-1795",
   instagram: "@oficialadnp",
   colors: {
     background: "#FAFAF8",
