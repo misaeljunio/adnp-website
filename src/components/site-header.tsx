@@ -11,7 +11,7 @@ export function SiteHeader() {
           <div className="flex-shrink-0 transition-transform group-hover:scale-105">
             <div className="rounded-full ring-2 ring-[#DBC19C]/70 ring-offset-2 ring-offset-[#FAFAF8] shadow-md">
               <Image
-                src="/adnp-website/logo.png"
+                src="/logo.png"
                 alt={siteConfig.churchName}
                 width={60}
                 height={60}
