@@ -13,7 +13,7 @@ export function SiteFooter() {
             <div className="flex-shrink-0">
               <div className="rounded-full ring-2 ring-[#DBC19C]/60 ring-offset-2 ring-offset-[#FAFAF8] shadow-sm">
                 <Image
-                  src="/adnp-website/logo.png"
+                  src="/logo.png"
                   alt={siteConfig.churchName}
                   width={52}
                   height={52}
